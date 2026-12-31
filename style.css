@@ -610,3 +610,26 @@ input[type="date"]:focus {
     flex-wrap: wrap;
   }
 }
+/* Force dark, readable text inside all white cards */
+.card,
+.stats-card,
+.history-card,
+section,
+.card h2,
+.card h3,
+.stats-card h2,
+.history-card h2,
+#stats-section h2,
+#history-section h2 {
+    color: #1e293b !important;
+}
+
+.card p,
+.stats-card p,
+.history-card p,
+.subtitle,
+.empty-message,
+.stats-subtitle,
+.no-stats {
+    color: #64748b !important;
+}
